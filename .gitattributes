@@ -1,0 +1,18 @@
+# Terraform configuration files — always LF
+*.tf       text eol=lf
+*.tfvars   text eol=lf
+*.tfstate  text eol=lf
+*.tfstate.backup text eol=lf
+
+# Terraform lock file — text, LF
+.terraform.lock.hcl text eol=lf
+
+# Ignore converting anything in .terraform directory (binary plugins, etc.)
+.terraform/** -text
+
+# Optional: treat JSON files (like Terraform plan output) as LF
+*.json     text eol=lf
+
+# Ignore CRLF conversion for binaries (like provider executables)
+*.exe      -text
+*.dll      -text
